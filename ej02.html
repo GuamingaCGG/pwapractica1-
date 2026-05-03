@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECNOCHG - Soluciones Digitales</title>
+
+    <style>
+        /* ===== ESTILOS GENERALES ===== */
+        
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        
+        h2 {
+            text-align: center;
+            color: #0a0a23;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            font-size: 15px;
+            line-height: 1.7;
+        }
+        
+        section {
+            padding: 60px 40px;
+        }
+        /* Fondos */
+        
+        .fondo-gris {
+            background-color: #f3e5f5;
+        }
+        
+        .subtitulo {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        /* ===== NAVEGACIÓN ===== */
+        
+        nav {
+            background-color: #0a0a23;
+            /* Azul Oscuro */
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .logo span {
+            color: #e1bee7;
+        }
+        
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        
+        nav ul a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        nav ul a:hover {
+            color: #e1bee7;
+        }
+        /* ===== INICIO ===== */
+        
+        #inicio {
+            background-color: #0a0a23;
+            color: white;
+            text-align: center;
+            padding: 100px 40px;
+        }
+        
+        #inicio h1 {
+            font-size: 40px;
+            margin-bottom: 16px;
+        }
+        
+        #inicio h1 span {
+            color: #e1bee7;
+        }
+        
+        #inicio p {
+            color: #aab8cc;
+            font-size: 16px;
+            max-width: 550px;
+            margin: 0 auto 30px;
+        }
+        
+        .boton {
+            display: inline-block;
+            background-color: #7b1fa2;
+            /* Morado base */
+            color: white;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+        }
+        
+        .boton:hover {
+            background-color: #4a0072;
+        }
+        /* ===== SERVICIOS ===== */
+        
+        .fila-tarjetas {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .tarjeta {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 24px 20px;
+            width: 200px;
+            text-align: center;
+        }
+        
+        .tarjeta-icono {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+        /* ===== PORTAFOLIO ===== */
+        
+        .fila-proyectos {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .proyecto {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            width: 220px;
+            overflow: hidden;
+        }
+        
+        .proyecto-imagen {
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 44px;
+        }
+        
+        .proyecto-info {
+            padding: 16px;
+        }
+        /* ===== TESTIMONIOS o Comentarios ===== */
+        
+        .fila-testimonios {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .testimonio {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 24px;
+            width: 240px;
+        }
+        
+        .autor-nombre {
+            font-weight: bold;
+            color: #0a0a23;
+        }
+        /* ===== CONTACTO ===== */
+        
+        #contacto {
+            background-color: #0a0a23;
+            color: white;
+        }
+        
+        .dato-contacto {
+            text-align: center;
+            color: #e1bee7;
+        }
+        
+        .formulario {
+            max-width: 640px;
+            margin: 0 auto;
+        }
+        
+        .campo-completo input,
+        .campo-completo textarea {
+            width: 100%;
+            padding: 11px 14px;
+            background-color: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            color: white;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+        
+        .boton-enviar {
+            width: 100%;
+            padding: 14px;
+            background-color: #7b1fa2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        footer {
+            background-color: #050510;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">TECNO<span>CHG</span></div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#portafolio">Portafolio</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio">
+        <h1>Soluciones digitales <span>con TECNOCHG</span></h1>
+        <p>Innovación y tecnología personalizada para potenciar tu presencia en el mundo digital.</p>
+        <a href="#contacto" class="boton">Contáctanos</a>
+    </section>
+
+    <section id="servicios" class="fondo-gris">
+        <h2>Nuestros Servicios</h2>
+        <p class="subtitulo">Todo lo que tu marca necesita</p>
+        <div class="fila-tarjetas">
+            <div class="tarjeta">
+                <div class="tarjeta-icono">💻</div>
+                <h3>Desarrollo Web</h3>
+                <p>Sitios modernos y optimizados.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-icono">🎨</div>
+                <h3>Diseño UI/UX</h3>
+                <p>Interfaces intuitivas y atractivas.</p>
+            </div>
+            <div class="tarjeta">
+                <div class="tarjeta-icono">🔐</div>
+                <h3>Seguridad</h3>
+                <p>Protección total de tus datos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portafolio">
+        <h2>Nuestro Portafolio</h2>
+        <p class="subtitulo">Proyectos destacados de TECNOCHG</p>
+        <div class="fila-proyectos">
+            <div class="proyecto">
+                <div class="proyecto-imagen" style="background-color:#f3e5f5;">🏪</div>
+                <div class="proyecto-info">
+                    <h3>E-commerce Pro</h3>
+                    <p>Tienda online con pagos seguros.</p>
+                </div>
+            </div>
+            <div class="proyecto">
+                <div class="proyecto-imagen" style="background-color:#e1bee7;">📊</div>
+                <div class="proyecto-info">
+                    <h3>Dashboard</h3>
+                    <p>Análisis de datos en tiempo real.</p>
+                </div>
+            </div>
+            <div class="proyecto">
+                <div class="proyecto-imagen" style="background-color:#ce93d8;">📱</div>
+                <div class="proyecto-info">
+                    <h3>App Fitness</h3>
+                    <p>Gestión de salud y rutinas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonios" class="fondo-gris">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <p class="subtitulo">Experiencias reales con nosotros</p>
+        <div class="fila-testimonios">
+            <div class="testimonio">
+                <p>"El diseño superó mis expectativas, captaron la esencia de mi marca perfectamente."</p>
+                <p class="autor-nombre">Melani Espinoza</p>
+                <p style="font-size: 12px; color: #999;">Directora Creativa</p>
+            </div>
+            <div class="testimonio">
+                <p>"Excelente soporte técnico y rapidez en la entrega del proyecto. Muy profesionales."</p>
+                <p class="autor-nombre">Jorge Carrera</p>
+                <p style="font-size: 12px; color: #999;">Gerente de Operaciones</p>
+            </div>
+            <div class="testimonio">
+                <p>"Gracias a TECNOCHG mi empresa logró dar el salto digital que tanto necesitábamos."</p>
+                <p class="autor-nombre">Neytan Gorozabel</p>
+                <p style="font-size: 12px; color: #999;">Fundador de TechStart</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p class="subtitulo">Estamos listos para ayudarte</p>
+        <div class="fila-contacto">
+            <div class="dato-contacto">
+                <strong>Correo</strong>
+                <p>info@tecnochg.com</p>
+            </div>
+            <div class="dato-contacto">
+                <strong>Teléfono</strong>
+                <p>+593 99 019 1096</p>
+            </div>
+        </div>
+        <div class="formulario">
+            <div class="campo-completo"><input type="text" placeholder="Tu Nombre"></div>
+            <div class="campo-completo"><input type="email" placeholder="tu@tecnochg.com"></div>
+            <div class="campo-completo"><textarea placeholder="Cuéntanos tu proyecto..."></textarea></div>
+            <button class="boton-enviar">Enviar Mensaje</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 TECNOCHG — Hecho con Pasión Digital</p>
+    </footer>
+
+</body>
+
+</html>
